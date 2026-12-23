@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"Tunç",
+	"description":	{
+		"":	"XIAO ESP32-C3 tactical anahtarlik kutusu"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
