@@ -1,3 +1,5 @@
+<p align="right"><a href="README.md"><img src="docs/dil/tr-on.svg" height="30" alt="Türkçe"></a> <a href="README.en.md"><img src="docs/dil/en-off.svg" height="30" alt="English"></a></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/kapak-dark.svg">
   <img src="docs/kapak-light.svg" alt="Keychains. Anahtarının ucunda yaşayan küçük ekran." width="100%">
@@ -16,6 +18,15 @@ Anahtarlık boyunda bir kutu, içinde 1,69 inçlik renkli ekran, hareket sensör
 | **GothGirlKey** | Pastel gotik, yarasa kanatlı |
 
 ## İçinde ne var
+
+```mermaid
+flowchart LR
+    P[Pil] --> X[XIAO ESP32-C3]
+    X -- SPI --> E[ST7789V2 ekran<br>240 x 280]
+    S[MPU6050<br>hareket sensörü] -- I2C --> X
+    D[Düğme] --> X
+```
+
 
 | Parça | Bağlantı |
 |---|---|
